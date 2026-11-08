@@ -21,18 +21,18 @@ Platform Engineer, and CTO<br />
 
 <!-- simple-lang-stats -->
 ```
-37.08% ==    JavaScript
-25.01% =     Fluent
-13.86% =     TypeScript
- 7.59% =     Python
- 5.97% =     TeX
- 3.64% =     Astro
- 2.43% =     CSS
- 1.45% =     MDX
- 1.33% =     BibTeX Style
- 0.89% =     HTML
- 0.23% =     Julia
- 0.19% =     Shell
+38.66% ==    JavaScript
+24.57% =     Fluent
+13.44% =     TypeScript
+ 7.36% =     Python
+ 5.79% =     TeX
+ 3.53% =     Astro
+ 2.36% =     CSS
+ 1.41% =     MDX
+ 1.29% =     BibTeX Style
+ 0.86% =     HTML
+ 0.22% =     Julia
+ 0.18% =     Shell
   0.1% =     HCL
  0.09% =     Typst
  0.05% =     XSLT
