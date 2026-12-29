@@ -20,7 +20,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
         
       - name: Update language stats
-        uses: carolyn-sun/simple-lang-stats@30debd34bb0b268a1c5bd67f25e1cf522289864a # main
+        uses: carolyn-sun/simple-lang-stats@latest
         with:
           PAT: ${{ secrets.PAT }}
           username: ${{ github.repository_owner }}
