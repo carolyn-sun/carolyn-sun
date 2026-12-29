@@ -21,26 +21,14 @@ Platform Engineer, and CTO<br />
 
 <!-- simple-lang-stats -->
 ```
-   38% ==    JavaScript
-24.15% =     Fluent
-13.34% =     TypeScript
- 7.72% =     Python
- 5.69% =     TeX
- 3.91% =     Astro
- 2.48% =     CSS
- 1.37% =     MDX
- 1.26% =     BibTeX Style
- 0.84% =     HTML
- 0.68% =     Shell
- 0.23% =     Julia
- 0.09% =     HCL
- 0.09% =     Typst
- 0.05% =     XSLT
- 0.05% =     Ruby
- 0.02% =     PowerShell
- 0.01% =     Objective-C
- 0.01% =     Perl
- 0.01% =     Batchfile
+72.94% ====  TypeScript
+12.56% =     Astro
+ 5.11% =     Python
+ 4.81% =     JavaScript
+ 1.45% =     HTML
+ 1.37% =     CSS
+ 1.25% =     Julia
+ 0.51% =     Shell
 ```
-*Based on 22 non-forked repositories for Carolyn Sun (carolyn-sun)<br/>Powered by [carolyn-sun/simple-lang-stats](https://github.com/carolyn-sun/simple-lang-stats)*
+*Based on 8 non-forked repositories for Carolyn Sun (carolyn-sun)<br/>Powered by [carolyn-sun/simple-lang-stats](https://github.com/carolyn-sun/simple-lang-stats)*
 <!-- /simple-lang-stats -->
