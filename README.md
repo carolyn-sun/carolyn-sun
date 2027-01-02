@@ -17,8 +17,6 @@ Here are some ideas to get you started:
 Platform Engineer, and CTO<br />
 [https://carolyn.sh](https://carolyn.sh) | [Message Board](https://github.com/carolyn-sun/carolyn-sun/discussions/1)
 
-## Language statistics
-
 <!-- simple-lang-stats -->
 ```
 22.13% =     TypeScript
